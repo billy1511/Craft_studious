@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jasa Pembuatan Website & Desain | craft studios</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            overflow-x: hidden;
+        }
+        header {
+            background: rgba(0, 123, 255, 0.9);
+            color: white;
+            padding: 20px;
+            text-align: center;
+            position: fixed;
+            width: 100%;
+            z-index: 1000;
+            backdrop-filter: blur(10px);
+        }
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+        nav a:hover {
+            color: #ff6b35;
+        }
+        .hero {
+            background: url('https://via.placeholder.com/1920x600?text=Creative+Website+Design') no-repeat center center/cover;
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+            position: relative;
+        }
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(0, 0, 0, 0.5);
+        }
+        .hero-content {
+            position: relative;
+            z-index: 1;
+        }
+        .hero h1 {
+            font-size: 4em;
+            margin: 0;
+            animation: fadeInUp 1s ease-out;
+        }
+        .hero p {
+            font-size: 1.5em;
+            margin: 20px 0;
+            animation: fadeInUp 1.5s ease-out;
+        }
+        .cta-button {
+            background: linear-gradient(45deg, #ff6b35, #f7931e);
+            color: white;
+            padding: 15px 30px;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: bold;
+            transition: transform 0.3s, box-shadow 0.3s;
+            animation: fadeInUp 2s ease-out;
+        }
+        .cta-button:hover {
+            transform: scale(1.1);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+        }
+        section {
+            padding: 80px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+            opacity: 0;
+            transform: translateY(50px);
+            transition: opacity 1s, transform 1s;
+        }
+        section.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .services {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+        }
+        .service {
+            background: white;
+            padding: 30px;
+            margin: 20px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            width: 30%;
+            text-align: center;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        .service:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+        }
+        .service svg {
+            width: 50px;
+            height: 50px;
+            margin-bottom: 15px;
+        }
+        .portfolio {
+            background: #f8f9fa;
+            text-align: center;
+        }
+        .portfolio img {
+            width: 300px;
+            height: 200px;
+            margin: 10px;
+            border-radius: 10px;
+            transition: transform 0.3s;
+        }
+        .portfolio img:hover {
+            transform: scale(1.05);
+        }
+        .testimonials {
+            background: white;
+        }
+        .testimonial {
+            margin: 20px 0;
+            padding: 20px;
+            border-left: 5px solid #007bff;
+            background: #e9ecef;
+            border-radius: 10px;
+        }
+        footer {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        @media (max-width: 768px) {
+            .services {
+                flex-direction: column;
+            }
+            .service {
+                width: 100%;
+            }
+            .hero h1 {
+                font-size: 2.5em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>CRAFT STUDIOS</h1>
+        <nav>
+            <a href="#services">Layanan</a>
+           
+            <a href="#contact">Kontak</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Website & Desain yang menarik</h1>
+            <p>Tingkatkan bisnis Anda dengan solusi digital yang kreatif dan efektif.</p>
+            <a href="#contact" class="cta-button">Mulai Sekarang!</a>
+        </div>
+    </section>
+
+    <section id="services">
+        <h2>Layanan Kami</h2>
+        <div class="services">
+            <div class="service">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="#007bff"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                <h3>Pembuatan Website</h3>
+                <p>Website responsif, cepat, dan SEO-friendly untuk semua kebutuhan bisnis Anda.</p>
+            </div>
+            <div class="service">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="#ff6b35"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+                <h3>Desain Grafis</h3>
+                <p>Logo, banner, dan desain visual yang menarik dan profesional.</p>
+            </div>
+            
+            </div>
+        </div>
+    
+
+    <section id="testimonials" class="testimonials">
+        <h2>Testimoni Pelanggan</h2>
+        <div class="testimonial">
+            <p>"Website mereka benar-benar mengubah bisnis saya! Website ini Sangat responsif dan gak butuh waktu lama banget ." - pemilik cafe</p>
+        </div>
+        <div class="testimonial">
+            <p>"Desain banner yang saya pesan luar biasa. dan ini dikerjakan oleh tim profesional dan cepat." - OWNER umkm</p>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Hubungi Kami</h2>
+        <form action="#" method="post">
+            <input type="text" placeholder="Nama Anda" required style="width: 100%; padding: 15px; margin: 10px 0; border-radius: 10px; border: none; box-shadow: 0 5px 15px rgba(0,0,0,0.1);">
+            <input type="email" placeholder="Email Anda" required style="width: 100%; padding: 15px; margin: 10px 0; border-radius: 10px; border: none; box-shadow: 0 5px 15px rgba(0,0,0,0.1);">
+            <textarea placeholder="Pesan Anda" required style="width: 100%; padding: 15px; margin: 10px 0; border-radius: 10px; border: none; box-shadow: 0 5px 15px rgba(0,0,0,0.1);"></textarea>
+            <button type="submit" class="cta-button" style="border: none;">Kirim Pesan</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 CRAFT STUDIOS. Semua hak dilindungi.</p>
+        
+        
+        
+        WA ; 0812-4602-8243</p>
+        
+        IG ; idea_craft.desain.
+    </footer>
+
+    <script>
+        // Animasi scroll
+        const sections = document.querySelectorAll('section');
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        });
+        sections.forEach(section => observer.observe(section));
+    </script>
+</body>
+</html>
